@@ -1,0 +1,13 @@
+order_id,sku,order_date,platform,quantity,price,city
+ORD1001,SKU-77,2026-03-15,Amazon,2,"₹1,299",Mumbai
+ORD1002,sku-12,15/03/2026,flipkart ,1,499,delhi
+ORD1003,SKU-45,"Mar 15, 2026",Blinkit,3,89.50,Pune
+ORD1004,SKU-90,15.03.26,Amazon,1,250,Thane
+ORD1005,SKU-31,soon,Flipkart,1,300,Mumbai
+ORD1006,SKU-18,2026-03-16,Amazon,2,abc,Pune
+ORD1007,,2026-03-16,Blinkit,1,120,Delhi
+ORD1001,SKU-77,2026-03-15,Amazon,2,"₹1,299",Mumbai
+ORD1008,SKU-22,,Flipkart,1,799,Mumbai
+ORD1009,SKU-50,2026-03-17
+ORD1010,SKU-60,17-03-2026,Amazon,-2,300,Thane
+ORD1001,SKU-99,2026-03-18,Amazon,1,"₹2,000",Mumbai

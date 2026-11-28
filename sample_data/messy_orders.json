@@ -1,0 +1,6 @@
+[
+  {"order_id": "ORD2001", "sku": "sku-1", "order_date": "2026-04-01", "platform": "AMAZON", "quantity": 2, "price": 999.5, "city": "mumbai"},
+  {"order_id": "ORD2002", "sku": "SKU-2", "order_date": "01/04/2026", "platform": "blinkit", "quantity": "1", "price": "₹150", "city": "Thane"},
+  {"order_id": "ORD2003", "order_date": "2026-04-02", "platform": "Flipkart", "quantity": 1, "price": 200, "city": "Pune"},
+  "this is not an object"
+]

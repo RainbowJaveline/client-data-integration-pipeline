@@ -64,8 +64,8 @@ tests/           unit tests and end-to-end upload tests
 Requires Python 3.11 or later.
 
 ```bash
-git clone https://github.com/<RainbowJaveline>/<python-Project>.git
-cd <python-Project>
+git clone https://github.com/<RainbowJaveline>/<client-data-integration-pipeline>.git
+cd <client-data-integration-pipeline>
 python -m venv venv
 
 # Windows PowerShell
